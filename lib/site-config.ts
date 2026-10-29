@@ -63,8 +63,8 @@ export const automationServices: Service[] = [
     description:
       "Customer support chatbots for your website, WhatsApp, SMS, Instagram, and Facebook.",
     pricing: [
-      "Website: $199 setup + $79/month",
-      "Multi-channel: from $499 setup + $149/month",
+      "Website: $149 setup + $49/month",
+      "Multi-channel: from $399 setup + $149/month",
     ],
     icon: "message",
     image: siteConfig.images.services,
@@ -95,7 +95,7 @@ export const marketingServices: Service[] = [
     title: "Local SEO",
     description:
       "AI-assisted local SEO to help nearby homeowners discover your business.",
-    pricing: ["$149 setup + $299/month"],
+    pricing: ["$149 setup + $49/month"],
     icon: "search",
     image: siteConfig.images.services,
   },
@@ -113,7 +113,7 @@ export const marketingServices: Service[] = [
     title: "Customer Reactivation",
     description:
       "Personalized campaigns for customers already in your database, with appropriate consent.",
-    pricing: ["$249 per email campaign"],
+    pricing: ["$199 per email campaign"],
     icon: "users",
     image: siteConfig.images.services,
   },
